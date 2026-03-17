@@ -1,0 +1,11 @@
+{
+  "name": "bill-reminder-app",
+  "version": "1.0.0",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "backend": "npm run start --prefix backend"
+  }
+}
